@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2 id="formTitle">STUDENT FORM</h2>
+    <form id="studentForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" ><br><br>
+
+        <label for="fatherName">Father's Name:</label>
+        <input type="text" id="fatherName" name="fatherName" placeholder="Enter father's name" required><br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" placeholder="Enter your age" required><br><br>
+
+        <label for="cnic">Cnic:</label>
+        <input type="number" id="cnic" name="cnic" placeholder="Enter your cnic" required minlength="13"><br><br>
+
+        <label for="Education">Education</label>
+        <input type="text" id="Education" name="Education" placeholder="Enter your education" required><br><br>
+
+
+       <button type="button" onclick="submitForm()">Submit</button> 
+       <button type="button" onclick="previewStudent()">Preview</button>
+       </form>
+       <div id="studentPreview" class="card">
+           <h3>Student Preview</h3>
+           <p><strong>Name:</strong> <span id="previewName"></span></p>
+           <p><strong>Father's Name:</strong> <span id="previewFatherName"></span></p>
+           <p><strong>Age:</strong> <span id="previewAge"></span></p>
+           <p><strong>Cnic:</strong> <span id="previewCnic"></span></p>
+           <p><strong>Education:</strong> <span id="previewEducation"></span></p>
+       </div>
+
+
+       
+   <script src="script.js"></script>
+</body>
+</html>
